@@ -8,13 +8,14 @@
 
 ### Semantic Visualization
 
-<video src="https://github.com/user-attachments/assets/f10d74f4-af2b-4dc3-a11a-5b21192bed26" controls="controls" width="100%"></video>
+
+https://github.com/user-attachments/assets/c7abba8d-c156-43c4-abf4-d2bd1c38f3a9
 
 
 ### Ficus
 
-<video src="https://github.com/user-attachments/assets/7dfbd72a-22ed-445d-bfe5-c3165bc4195c" controls="controls" width="100%"></video>
 
+https://github.com/user-attachments/assets/c48a6084-9e4c-4ba2-83a2-f98219842103
 
 
 
